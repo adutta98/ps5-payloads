@@ -1,0 +1,31 @@
+{
+  "name": "adutta98 PS5 payload source",
+  "payloads": [
+    {
+      "id": "kstuff-14xx",
+      "name": "kstuff (14.xx build)",
+      "filename": "kstuff-14xx.elf",
+      "url": "https://raw.githubusercontent.com/adutta98/ps5-payloads/main/payloads/kstuff-14xx.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.06",
+      "description": "Kstuff-NG v1.06, the 14.xx build (kstuff-14xx.elf, 2,173,752 B). For firmware 14.00-14.42. NOT the plain kstuff.elf, which is 13.60-and-below and takes a 14.42 console down mid-sequence.",
+      "last_update": "2026-12-30",
+      "version": "v1.06",
+      "category": "System & Jailbreak",
+      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002"
+    },
+    {
+      "id": "ps5-tailscale-fw14",
+      "name": "ps5-tailscale (14.42 rebuild)",
+      "filename": "tailscale-0.7.6-fw14.elf",
+      "url": "https://raw.githubusercontent.com/adutta98/ps5-payloads/main/payloads/tailscale-0.7.6-fw14.elf",
+      "source": "https://github.com/stilton2/ps5-tailscale-fw14",
+      "source_direct": "https://github.com/stilton2/ps5-tailscale-fw14",
+      "description": "ps5-tailscale v0.7.6 rebuilt for 14.42: SDK master ca939c8 plus PR #16 (unpatched getrandom returns zeros, dropping direct connections). The official 0.7.6 does not start on 14.42 (upstream issue #17). 25,197,184 B. Status page on :8090.",
+      "last_update": "2026-12-30",
+      "version": "v0.7.6",
+      "category": "Networking & Servers",
+      "checksum": "faa18e636b0f3ea9a4d8c542aa5352ba785bcdcfbdbebd651342a9af7093a461"
+    }
+  ]
+}

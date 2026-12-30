@@ -1,0 +1,5 @@
+{
+  "advertiseRoutes": [],
+  "blockedPorts": [9021, 8084],
+  "acl": {"src": ["100.0.0.0/8"]}
+}

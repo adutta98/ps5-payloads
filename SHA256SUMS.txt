@@ -1,0 +1,2 @@
+4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002  payloads/kstuff-14xx.elf
+faa18e636b0f3ea9a4d8c542aa5352ba785bcdcfbdbebd651342a9af7093a461  payloads/tailscale-0.7.6-fw14.elf
